@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tour Packages | Wanderly Travels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header">
+    <a class="brand" href="index.html">Wanderly <span>Travels</span></a>
+    <button id="menu-btn" type="button">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html" class="active">Tour Packages</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="tips.html">Travel Tips</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+  <div id="main">
+    <h1>Tour Packages</h1>
+    <p>Prices are per person. Filter by budget or estimate the cost for your group.</p>
+    <div class="tools">
+      <div class="field"><label for="budget-filter">Budget</label>
+        <select id="budget-filter"><option value="">All packages</option><option value="12000">Up to Rs. 12,000</option><option value="20000">Up to Rs. 20,000</option></select></div>
+      <div class="field"><label for="pkg-price">Package</label><select id="pkg-price"><option value="18500">Royal Rajasthan</option><option value="14000">Manali Adventure</option><option value="11500">Goa Beach Break</option><option value="21000">Kerala Backwaters</option><option value="9800">Spiritual Varanasi</option></select></div>
+      <div class="field"><label for="pkg-people">Travellers</label><input id="pkg-people" type="number" min="1" max="20" value="2"></div>
+    </div>
+    <p id="pkg-total" class="total">Estimated cost: Rs. 37,000</p>
+    <div class="table-wrap">
+      <table class="packages">
+        <caption>Sample Holiday Packages</caption>
+        <thead><tr><th>Package</th><th>Duration</th><th>Price (per person)</th><th>Inclusions</th></tr></thead>
+        <tbody>
+        <tr data-price="18500"><td>Royal Rajasthan</td><td>5 Days / 4 Nights</td><td class="price">Rs. 18,500</td><td>Hotel, breakfast, sightseeing</td></tr>
+        <tr data-price="14000"><td>Manali Adventure</td><td>4 Days / 3 Nights</td><td class="price">Rs. 14,000</td><td>Hotel, meals, rafting</td></tr>
+        <tr data-price="11500"><td>Goa Beach Break</td><td>3 Days / 2 Nights</td><td class="price">Rs. 11,500</td><td>Resort, breakfast, transfers</td></tr>
+        <tr data-price="21000"><td>Kerala Backwaters</td><td>5 Days / 4 Nights</td><td class="price">Rs. 21,000</td><td>Houseboat, meals, guide</td></tr>
+        <tr data-price="9800"><td>Spiritual Varanasi</td><td>3 Days / 2 Nights</td><td class="price">Rs. 9,800</td><td>Hotel, boat ride, aarti pass</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div id="footer">
+    <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210</p>
+    <p><a href="mailto:info@wanderlytravels.example">info@wanderlytravels.example</a> | <a href="#header">Back to Top</a></p>
+  </div>
+  <button id="back-to-top" type="button" hidden>Top</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
