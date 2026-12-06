@@ -1,0 +1,65 @@
+/* Wanderly Travels - style.css (Modules 3 and 4) */
+:root{ --primary:#0b5d7a; --primary-dark:#083f55; --accent:#f28c28; --bg:#f4f8fa; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI",Arial,sans-serif; font-size:16px; line-height:1.6;
+       background:var(--bg); color:#1d2b33; }
+h1,h2,h3 { font-family:Georgia,serif; color:var(--primary); }
+h2 { font-size:1.6rem; } h3 { font-size:1.2rem; }
+img { max-width:100%; }
+hr { border:0; border-top:1px solid #cfdde4; margin:18px 0; }
+#header { background:var(--primary-dark); display:flex; justify-content:space-between;
+          align-items:center; padding:10px 24px; }
+.logo { color:#fff; font-family:Georgia,serif; font-weight:bold; font-size:20px; }
+.logo span { color:var(--accent); }
+#menu ul { list-style:none; margin:0; padding:0; display:flex; }
+#menu a { color:#fff; text-decoration:none; margin-left:14px; padding:5px 12px;
+          border-radius:20px; font-size:14px; }
+#menu a.active { background:var(--accent); }
+#menuBtn { display:none; background:var(--accent); color:#fff; border:0; border-radius:20px;
+           padding:6px 16px; font-weight:bold; }
+#hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff;
+        text-align:center; padding:70px 20px; }
+#hero h1 { color:#fff; font-size:2.2rem; margin:0 0 10px; }
+#main { max-width:1100px; margin:0 auto; padding:20px; }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.card { background:#fff; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,.08);
+        overflow:hidden; padding-bottom:10px; }
+.card h3, .card p { margin:8px 14px; }
+.pic { height:110px; }
+.c1{background:linear-gradient(135deg,#e5846f,#c95b55)} .c2{background:linear-gradient(135deg,#7ab8d8,#3d7ea3)}
+.c3{background:linear-gradient(135deg,#f6cf62,#fba77a)} .c4{background:linear-gradient(135deg,#7fcf9d,#2f8f6b)}
+.c5{background:linear-gradient(135deg,#d9a066,#9c5b3a)} .c6{background:linear-gradient(135deg,#c9b8e8,#7d6bb5)}
+.btn { display:inline-block; background:var(--accent); color:#fff; border:0; border-radius:20px;
+       padding:9px 22px; font-weight:bold; margin-top:12px; cursor:pointer; text-decoration:none; }
+.scroll { overflow-x:auto; }
+table.packages { border-collapse:collapse; width:100%; background:#fff; }
+table.packages caption { font-weight:bold; padding:8px; }
+table.packages th { background:var(--primary); color:#fff; text-align:left; padding:9px; }
+table.packages td { padding:9px; border-bottom:1px solid #e3ebef; }
+table.packages tr:nth-child(even) { background:#f1f6f8; }
+.price { color:var(--accent); font-weight:bold; }
+table.gallery { width:100%; border-collapse:separate; border-spacing:12px; text-align:center; }
+.calc { background:#fff; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,.08); padding:16px;
+        margin-top:18px; display:flex; gap:16px; flex-wrap:wrap; align-items:flex-end; }
+.calc div { flex:1; min-width:150px; }
+#total { flex-basis:100%; font-size:20px; color:var(--primary); font-weight:bold; }
+.twocol { display:flex; gap:30px; flex-wrap:wrap; }
+.twocol > div { flex:1; min-width:260px; }
+.formbox { background:#fff; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,.08); padding:20px; }
+label { font-weight:600; font-size:14px; display:block; margin-top:10px; }
+input[type=text],input[type=email],input[type=tel],input[type=number],select,textarea {
+  width:100%; padding:9px; border:1px solid #b9c7cf; border-radius:6px; font:inherit; }
+input.invalid, textarea.invalid { border-color:#c0392b; background:#fdecea; }
+.error { color:#c0392b; font-size:13px; min-height:18px; }
+#toast { display:none; background:#e8f6ec; border:1px solid #2e8b57; color:#1b5e3a;
+         padding:10px 14px; border-radius:8px; margin-top:12px; }
+#footer { background:var(--primary-dark); color:#fff; text-align:center; padding:14px; font-size:14px; }
+#footer a { color:var(--accent); }
+@media (max-width:900px){ .grid{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:600px){
+  .grid{ grid-template-columns:1fr; } body{ font-size:15px; }
+  #header{ flex-wrap:wrap; } #menuBtn{ display:block; }
+  #menu{ display:none; width:100%; text-align:center; } #menu.open{ display:block; }
+  #menu ul{ display:block; }
+  #menu a{ display:block; margin:6px 0; }
+}

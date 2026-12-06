@@ -1,36 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gallery | Wanderly Travels</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery - Wanderly Travels</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="header">
-    <a class="brand" href="index.html">Wanderly <span>Travels</span></a>
-    <button id="menu-btn" type="button">Menu</button>
-    <ul id="menu">
+<div id="header">
+  <div class="logo">Wanderly <span>Travels</span></div>
+  <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+  <div id="menu">
+    <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="destinations.html">Destinations</a></li>
       <li><a href="packages.html">Tour Packages</a></li>
-      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a class="active" href="gallery.html">Gallery</a></li>
       <li><a href="tips.html">Travel Tips</a></li>
       <li><a href="contact.html">Contact Us</a></li>
     </ul>
   </div>
-  <div id="main">
-    <h1>Gallery</h1>
-    <table class="gallery">
-      <tr><td><img src="images/jaipur.svg" alt="Jaipur" width="600" height="400"><br>Jaipur</td><td><img src="images/manali.svg" alt="Manali" width="600" height="400"><br>Manali</td><td><img src="images/goa.svg" alt="Goa" width="600" height="400"><br>Goa</td></tr>
-      <tr><td><img src="images/kerala.svg" alt="Kerala" width="600" height="400"><br>Kerala</td><td><img src="images/varanasi.svg" alt="Varanasi" width="600" height="400"><br>Varanasi</td><td><img src="images/leh.svg" alt="Leh" width="600" height="400"><br>Leh</td></tr>
-    </table>
-  </div>
-  <div id="footer">
-    <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210</p>
-    <p><a href="mailto:info@wanderlytravels.example">info@wanderlytravels.example</a> | <a href="#header">Back to Top</a></p>
-  </div>
-  <button id="back-to-top" type="button" hidden>Top</button>
-  <script src="js/script.js"></script>
+</div>
+<div id="main">
+  <h2>Gallery</h2>
+  <table class="gallery">
+    <tr>
+      <td><img src="images/jaipur.jpg" alt="Jaipur: Amber Fort"><br>Jaipur: Amber Fort</td>
+      <td><img src="images/manali.jpg" alt="Manali: snow-covered valley"><br>Manali: snow-covered valley</td>
+      <td><img src="images/goa.jpg" alt="Goa: sunny beach"><br>Goa: sunny beach</td>
+    </tr>
+    <tr>
+      <td><img src="images/kerala.jpg" alt="Kerala: houseboat on backwaters"><br>Kerala: houseboat on backwaters</td>
+      <td><img src="images/varanasi.jpg" alt="Varanasi: evening aarti"><br>Varanasi: evening aarti</td>
+      <td><img src="images/agra.jpg" alt="Agra: Taj Mahal"><br>Agra: Taj Mahal</td>
+    </tr>
+  </table>
+</div>
+<div id="footer">
+  <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210 |
+  <a href="mailto:info@wanderlytravels.in">info@wanderlytravels.in</a></p>
+  <p><a href="contact.html">Contact Us</a> | <a href="#header">Back to Top</a> | &copy; <span id="year">2026</span></p>
+</div>
+<script src="script.js"></script>
 </body>
 </html>

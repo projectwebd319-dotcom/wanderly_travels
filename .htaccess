@@ -1,4 +1,0 @@
-# .htaccess - placed in public_html on the hosting server
-DirectoryIndex index.html
-ErrorDocument 404 /404.html
-Options -Indexes

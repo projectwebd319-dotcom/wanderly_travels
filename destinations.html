@@ -1,59 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Destinations | Wanderly Travels</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destinations - Wanderly Travels</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="header">
-    <a class="brand" href="index.html">Wanderly <span>Travels</span></a>
-    <button id="menu-btn" type="button">Menu</button>
-    <ul id="menu">
+<div id="header">
+  <div class="logo">Wanderly <span>Travels</span></div>
+  <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+  <div id="menu">
+    <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="destinations.html" class="active">Destinations</a></li>
+      <li><a class="active" href="destinations.html">Destinations</a></li>
       <li><a href="packages.html">Tour Packages</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="tips.html">Travel Tips</a></li>
       <li><a href="contact.html">Contact Us</a></li>
     </ul>
   </div>
-  <div id="main">
-    <h1>Destinations</h1>
-    <p>Six places our travellers ask about most.</p>
-    <div class="grid">
-      <div class="card">
-        <div class="pic jaipur"></div>
-        <div class="card-body"><h3>Jaipur, Rajasthan</h3><p>Forts, palaces and colourful bazaars.</p></div>
-      </div>
-      <div class="card">
-        <div class="pic manali"></div>
-        <div class="card-body"><h3>Manali, Himachal Pradesh</h3><p>Snow, adventure sports and mountain views.</p></div>
-      </div>
-      <div class="card">
-        <div class="pic goa"></div>
-        <div class="card-body"><h3>Goa</h3><p>Sunny beaches, cafes and nightlife.</p></div>
-      </div>
-      <div class="card">
-        <div class="pic kerala"></div>
-        <div class="card-body"><h3>Kerala</h3><p>Calm backwaters, houseboats and spice gardens.</p></div>
-      </div>
-      <div class="card">
-        <div class="pic varanasi"></div>
-        <div class="card-body"><h3>Varanasi, Uttar Pradesh</h3><p>Ancient ghats, river boat rides and evening aarti.</p></div>
-      </div>
-      <div class="card">
-        <div class="pic leh"></div>
-        <div class="card-body"><h3>Leh, Ladakh</h3><p>High mountain passes, monasteries and blue lakes.</p></div>
-      </div>
-    </div>
+</div>
+<div id="main">
+  <h2>Popular Destinations</h2>
+  <div class="grid">
+    <div class="card"><div class="pic c1"></div><h3>Jaipur, Rajasthan</h3><p>Forts, palaces and colourful bazaars.</p></div>
+    <div class="card"><div class="pic c2"></div><h3>Manali, Himachal Pradesh</h3><p>Snow, adventure sports and mountain views.</p></div>
+    <div class="card"><div class="pic c3"></div><h3>Goa</h3><p>Sunny beaches, cafes and nightlife.</p></div>
+    <div class="card"><div class="pic c4"></div><h3>Kerala Backwaters</h3><p>Houseboats, calm waters and green villages.</p></div>
+    <div class="card"><div class="pic c5"></div><h3>Varanasi, Uttar Pradesh</h3><p>Ganga ghats, boat rides and evening aarti.</p></div>
+    <div class="card"><div class="pic c6"></div><h3>Agra, Uttar Pradesh</h3><p>The Taj Mahal and Mughal heritage.</p></div>
   </div>
-  <div id="footer">
-    <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210</p>
-    <p><a href="mailto:info@wanderlytravels.example">info@wanderlytravels.example</a> | <a href="#header">Back to Top</a></p>
-  </div>
-  <button id="back-to-top" type="button" hidden>Top</button>
-  <script src="js/script.js"></script>
+</div>
+<div id="footer">
+  <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210 |
+  <a href="mailto:info@wanderlytravels.in">info@wanderlytravels.in</a></p>
+  <p><a href="contact.html">Contact Us</a> | <a href="#header">Back to Top</a> | &copy; <span id="year">2026</span></p>
+</div>
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,49 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Travel Tips | Wanderly Travels</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Tips - Wanderly Travels</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="header">
-    <a class="brand" href="index.html">Wanderly <span>Travels</span></a>
-    <button id="menu-btn" type="button">Menu</button>
-    <ul id="menu">
+<div id="header">
+  <div class="logo">Wanderly <span>Travels</span></div>
+  <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+  <div id="menu">
+    <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="destinations.html">Destinations</a></li>
       <li><a href="packages.html">Tour Packages</a></li>
       <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="tips.html" class="active">Travel Tips</a></li>
+      <li><a class="active" href="tips.html">Travel Tips</a></li>
       <li><a href="contact.html">Contact Us</a></li>
     </ul>
   </div>
-  <div id="main">
-    <h1>Travel Tips</h1>
-    <h2>Packing list</h2>
-    <ol>
-      <li>Photo ID and printed tickets</li>
-      <li>Clothes for the weather and comfortable shoes</li>
-      <li>Charger, power bank and basic medicines</li>
-    </ol>
-    <h2>Safety</h2>
-    <ul>
-      <li>Share your plan and hotel details with family.</li>
-      <li>Follow local guides near rivers, beaches and mountain roads.</li>
-    </ul>
-    <h2>Booking advice</h2>
-    <ul>
-      <li>Book 4 to 6 weeks early for holidays and festivals.</li>
-      <li>Check inclusions and cancellation terms before paying.</li>
-    </ul>
-    <p><a href="#header">Back to Top</a></p>
+</div>
+<div id="main">
+  <h2>Travel Tips</h2>
+  <p>Jump to: <a href="#packing">Packing List</a> | <a href="#safety">Safety</a> | <a href="#booking">Booking Advice</a></p>
+  <div class="formbox">
+    <h3 id="packing">Packing List</h3>
+    <ul><li>Government photo ID and printed tickets</li><li>Light clothes, or woollens for hills</li>
+    <li>Power bank, charger and basic medicines</li></ul>
+    <hr>
+    <h3 id="safety">Safety</h3>
+    <ul><li>Share your itinerary with family</li><li>Keep copies of important documents</li>
+    <li>Use only registered guides and taxis</li></ul>
+    <hr>
+    <h3 id="booking">Booking Advice</h3>
+    <ol><li>Book early for festival seasons</li><li>Compare inclusions, not just prices</li>
+    <li>Confirm the cancellation policy in writing</li></ol>
   </div>
-  <div id="footer">
-    <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210</p>
-    <p><a href="mailto:info@wanderlytravels.example">info@wanderlytravels.example</a> | <a href="#header">Back to Top</a></p>
-  </div>
-  <button id="back-to-top" type="button" hidden>Top</button>
-  <script src="js/script.js"></script>
+</div>
+<div id="footer">
+  <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210 |
+  <a href="mailto:info@wanderlytravels.in">info@wanderlytravels.in</a></p>
+  <p><a href="contact.html">Contact Us</a> | <a href="#header">Back to Top</a> | &copy; <span id="year">2026</span></p>
+</div>
+<script src="script.js"></script>
 </body>
 </html>

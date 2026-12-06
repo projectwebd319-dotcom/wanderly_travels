@@ -1,57 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact Us | Wanderly Travels</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us - Wanderly Travels</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="header">
-    <a class="brand" href="index.html">Wanderly <span>Travels</span></a>
-    <button id="menu-btn" type="button">Menu</button>
-    <ul id="menu">
+<div id="header">
+  <div class="logo">Wanderly <span>Travels</span></div>
+  <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+  <div id="menu">
+    <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="destinations.html">Destinations</a></li>
       <li><a href="packages.html">Tour Packages</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="tips.html">Travel Tips</a></li>
-      <li><a href="contact.html" class="active">Contact Us</a></li>
+      <li><a class="active" href="contact.html">Contact Us</a></li>
     </ul>
   </div>
-  <div id="main">
-    <h1>Contact Us</h1>
-    <div class="two-col">
-      <div>
-        <p><b>Address:</b> Knowledge Park II, Greater Noida</p>
-        <p><b>Phone:</b> +91 98765 43210</p>
-        <p><b>Office hours:</b> Mon-Sat, 10 AM - 6 PM</p>
-        <p><b>Email:</b> <a href="mailto:info@wanderlytravels.example">info@wanderlytravels.example</a></p>
-      </div>
-      <div class="form-box">
-        <h2>Send an Inquiry</h2>
-        <form id="inquiry-form" novalidate>
-          <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text"><span class="error"></span></div>
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email"><span class="error"></span></div>
-          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel"><span class="error"></span></div>
-          <div class="field"><label for="destination">Destination</label><select id="destination"><option>Jaipur</option><option>Manali</option><option>Goa</option><option>Kerala</option><option>Varanasi</option><option>Leh</option></select></div>
-          <div class="field"><label for="date">Travel Date</label><input id="date" name="date" type="date"><span class="error"></span></div>
-          <p>Travel type:
-            <label><input type="radio" name="type" checked> Solo</label>
-            <label><input type="radio" name="type"> Family</label>
-            <label><input type="radio" name="type"> Group</label></p>
-          <div class="field"><label for="message">Message</label><textarea id="message" rows="4"></textarea></div>
-          <button class="btn" type="submit">Send Inquiry</button>
-          <p id="form-success" hidden>Thank you! Your inquiry looks valid. (Demo: it is not sent anywhere.)</p>
-        </form>
-      </div>
+</div>
+<div id="main">
+  <div class="twocol">
+    <div>
+      <h2>Contact Us</h2>
+      <p><b>Address:</b> Knowledge Park II, Greater Noida</p>
+      <p><b>Phone:</b> +91 98765 43210</p>
+      <p><b>Office hours:</b> Mon-Sat, 10 AM - 6 PM</p>
+      <hr>
+      <p>Or email us: <a href="mailto:info@wanderlytravels.in">info@wanderlytravels.in</a></p>
+    </div>
+    <div class="formbox">
+      <h3>Send an Inquiry</h3>
+      <form onsubmit="return validateForm()" novalidate>
+        <label for="fullname">Full Name</label><input id="fullname" type="text">
+        <div class="error" id="fullnameErr"></div>
+        <label for="email">Email</label><input id="email" type="email">
+        <div class="error" id="emailErr"></div>
+        <label for="phone">Phone</label><input id="phone" type="tel">
+        <div class="error" id="phoneErr"></div>
+        <label for="dest">Destination</label>
+        <select id="dest"><option>Jaipur</option><option>Manali</option><option>Goa</option>
+        <option>Kerala</option><option>Varanasi</option></select>
+        <label>Travel Type</label>
+        <input type="radio" name="type" checked> Solo
+        <input type="radio" name="type"> Family
+        <input type="radio" name="type"> Group
+        <label for="message">Message</label><textarea id="message" rows="3"></textarea>
+        <div class="error" id="messageErr"></div>
+        <button class="btn" type="submit">Send Inquiry</button>
+        <div id="toast">Thank you! Your inquiry has been received. We will reply within 24 hours.</div>
+      </form>
     </div>
   </div>
-  <div id="footer">
-    <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210</p>
-    <p><a href="mailto:info@wanderlytravels.example">info@wanderlytravels.example</a> | <a href="#header">Back to Top</a></p>
-  </div>
-  <button id="back-to-top" type="button" hidden>Top</button>
-  <script src="js/script.js"></script>
+</div>
+<div id="footer">
+  <p>Wanderly Travels | Knowledge Park II, Greater Noida | +91 98765 43210 |
+  <a href="mailto:info@wanderlytravels.in">info@wanderlytravels.in</a></p>
+  <p><a href="contact.html">Contact Us</a> | <a href="#header">Back to Top</a> | &copy; <span id="year">2026</span></p>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
